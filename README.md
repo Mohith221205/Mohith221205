@@ -10,14 +10,17 @@ I co-founded **Thintava**, a canteen ordering app that won first prize among 200
 
 ### [Thintava](https://github.com/Mohith221205/Thintava)
 A canteen ordering app with live order tracking and QR pickup, built by a team of three. The server checks every price, and orders are created only from verified payments.
+
 `Flutter` `Firebase` `TypeScript` `Razorpay`
 
 ### [Human Activity Recognition](https://github.com/Mohith221205/HumanActivityRecognition)
-Recognises standing, sitting, walking and laying from a live webcam using pose and motion features. It reaches 80.2% accuracy on recordings held out from training.
+Recognises standing, sitting, walking and laying from a live webcam using pose and motion features. Reaches 80.2% accuracy across standing, sitting and walking on recordings held out from training.
+
 `Python` `scikit-learn` `MediaPipe` `OpenCV`
 
 ### AI-Powered Security Incident Investigation (in progress)
 Combines rule-based detection with an LLM that explains incidents using security playbooks and MITRE ATT&CK. A person approves, modifies or rejects each recommendation.
+
 `Python` `FastAPI` `React` `PostgreSQL` `pgvector`
 
 ## Skills
